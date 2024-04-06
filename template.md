@@ -1,4 +1,4 @@
-<h2> <img style="vertical-align: text-bottom;" src=https://slackmojis.com/emojis/13253-yay-frog/download/ width=27> 你好, Ni hao, Yue Yu here. </h2>
+<h2> <img style="vertical-align: text-bottom;" src=https://slackmojis.com/emojis/13253-yay-frog/download/ width=27> 你好, Yue Yu here. </h2>
 
 ---
 
@@ -8,9 +8,14 @@
 
 <img align='right' src=https://slackmojis.com/emojis/5264-coding/download> </td>
 
-- **State**: *Ph.D student at Virginia Tech*
-- **Research Interests**: *Formal Verification, Formal Methods, Operating System*
-- **Languages**: *C/C++, x86 Assembly, Haskell*
+- **Languages**: *C/C++, x86_64 Assembly*
+- **Experience**:
+  - 2016 - 2020: BSc. Computer Science in Chongqing University of Posts and Telecommunications
+  - 2020 - 2021: Ericsson, C++ Backend Developer
+  - 2021 - 2022: MSc. Computer Science in Trinity College Dublin
+  - 2022 - 2024: Research Assistant in Virginia Tech in Software Security and Linux Kernel
+  - 2024 - Now : Huawei, Hardware Protocol Developer (Embedded System and Linux Driver)
+
 
 ---
 
