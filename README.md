@@ -10,4 +10,5 @@
   - 2020 - 2021: Ericsson, C++ Backend Developer
   - 2021 - 2022: MSc. Computer Science in Trinity College Dublin
   - 2022 - 2024: Research Assistant in Virginia Tech in Software Security and Linux Kernel
-  - 2024 - Now : Huawei, Hardware Protocol Developer (Embedded System and Linux Driver)
+  - 2024 - 2026: Huawei, Firmware & UMD Engineer — NVMe/SAS
+  - 2026 - NOW: EVAS AI, NPU Firmware Performance Engineer
